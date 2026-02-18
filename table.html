@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Table</title>
+    <style>
+        table, tr, th, td {
+            border: 1px solid black;
+            border-collapse: collapse;
+        }
+
+        table {
+            padding-left: 20px;
+        }
+    </style>
+</head>
+<body>
+    <table border="2" cellpadding="10" cellspacing="5">
+        <caption>Student Result Sheet 2026</caption>
+        <thead style="background-color: aqua;">
+        <tr>
+            <th>Student ID</th>
+            <th>Full name</th>
+            <th>Gender</th>
+            <th>Course</th>
+            <th>Grade</th>
+        </tr>
+        </thead>
+
+        <tbody>
+        <tr>
+            <td>2025005712</td>
+            <td>Adewumi Akorede David</td>
+            <td>Male</td>
+            <td rowspan="2">Cyber Security Science</td>
+            <td>A</td>
+        </tr>
+        </tbody>
+
+        <tbody>
+        <tr>
+            <td>2025005765</td>
+            <td>Oluwaseyi Racheal</td>
+            <td>Female</td>
+            <td rowspan="2">Political Science</td>
+            <td colspan="2">B</td>
+        </tr>
+        <tr>
+            <td>2025005254</td>
+            <td>Moshood Rahmon</td>
+            <td>Male</td>
+            <td>C</td>
+        </tr>
+        </tbody>
+
+        <tbody>
+        <tr>
+            <td>2025008065</td>
+            <td>Omolola Samson</td>
+            <td>Male</td>
+            <td>Physiology</td>
+            <td>A</td>
+        </tr>
+        </tbody>
+
+        <tbody>
+        <tr>
+            <td>2025009005</td>
+            <td>Ololade Amos</td>
+            <td>Male</td>
+            <td>Medical Laboratory Science</td>
+            <td>B</td>
+        </tr>
+        </tbody>
+        <tfoot style="background-color: aqua;">
+            <tr>
+                <td colspan="6"><strong>Total students: 5</strong></td>
+            </tr>
+        </tfoot>
+    </table>
+</body>
+</html>
